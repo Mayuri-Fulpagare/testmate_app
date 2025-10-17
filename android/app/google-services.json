@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "814075870715",
+    "project_id": "testmateapp",
+    "storage_bucket": "testmateapp.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:814075870715:android:b7e66d7293ea2f1501df5e",
+        "android_client_info": {
+          "package_name": "com.example.testmate"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDYAG-q6Cm3b2HgPz7so3-gZuDVb984BpA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:814075870715:android:8904ea682152e3a501df5e",
+        "android_client_info": {
+          "package_name": "com.example.testmate_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDYAG-q6Cm3b2HgPz7so3-gZuDVb984BpA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
